@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DNS Cutzz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="DNS Cutzz home">
+        <span class="brand-mark">DNS</span>
+        <span>DNS Cutzz</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#book">Book</a>
+        <a href="#details">Details</a>
+        <a href="process.html">AI Process</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Open Monday to Saturday, 10 AM to 8 PM</p>
+          <h1>Fresh cutzz, clean lines, easy appointments.</h1>
+          <p>
+            Book a 30-minute appointment, get a confirmation, and show up ready.
+            DNS Cutzz keeps the schedule simple for clients and barbers.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#book">Make an appointment</a>
+            <a class="button" href="tel:+17325810701">Call the shop</a>
+          </div>
+        </div>
+        <div class="barber-visual" aria-label="Barbershop appointment preview">
+          <div class="shop-graphic signboard" aria-hidden="true">
+            <div class="pole-stripe"></div>
+            <div class="sign-content">
+              <h2>DNS Cutzz</h2>
+              <div class="sign-rule"></div>
+              <p>Clean cuts. Sharp lines. Easy booking.</p>
+              <small>Appointments Monday-Saturday</small>
+            </div>
+          </div>
+          <div class="ticket">
+            <p>Next Available</p>
+            <strong id="nextSlot">Today at 10:00 AM</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-strip" aria-label="Shop highlights">
+        <article>
+          <span>30</span>
+          <p>Minute appointment spacing</p>
+        </article>
+        <article>
+          <span>6</span>
+          <p>Booking days each week</p>
+        </article>
+        <article>
+          <span>10-8</span>
+          <p>Daily shop hours</p>
+        </article>
+      </section>
+
+      <section class="section-heading" id="services">
+        <p class="eyebrow">Services</p>
+        <h2>Choose the cut that fits the day.</h2>
+      </section>
+
+      <section class="service-grid two-services" aria-label="Barbershop services">
+        <article class="service-card accent-green">
+          <p>Classic</p>
+          <h3>Regular Cut</h3>
+          <strong>Starts at $30</strong>
+          <button type="button" data-service="Regular Cut">Select</button>
+        </article>
+        <article class="service-card accent-rust">
+          <p>Complete</p>
+          <h3>Cut + Beard</h3>
+          <strong>Starts at $45</strong>
+          <button type="button" data-service="Cut + Beard">Select</button>
+        </article>
+      </section>
+
+      <section class="booking-layout" id="book">
+        <div class="panel">
+          <div class="section-heading compact">
+            <p class="eyebrow">Appointments</p>
+            <h2>Book your visit.</h2>
+          </div>
+          <form id="bookingForm">
+            <label>
+              Full name
+              <input id="nameInput" type="text" autocomplete="name" required />
+            </label>
+            <label>
+              Phone number
+              <input
+                id="phoneInput"
+                type="tel"
+                autocomplete="tel"
+                placeholder="(732) 555-0123"
+                required
+              />
+            </label>
+            <label>
+              Service
+              <select id="serviceInput" required>
+                <option>Regular Cut</option>
+                <option>Cut + Beard</option>
+              </select>
+            </label>
+            <div class="form-row">
+              <label>
+                Date
+                <input id="dateInput" type="date" required />
+              </label>
+              <label>
+                Time
+                <input id="timeInput" type="time" min="10:00" max="19:30" step="1800" required />
+              </label>
+            </div>
+            <button class="button primary" type="submit">Confirm appointment</button>
+          </form>
+        </div>
+
+        <aside class="panel confirmation" aria-live="polite">
+          <p class="small-label">Booking status</p>
+          <h3 id="statusTitle">Ready when you are.</h3>
+          <p id="statusMessage">
+            Select a Monday-Saturday appointment between 10:00 AM and 8:00 PM.
+            Appointment times must start on the hour or half-hour.
+          </p>
+          <a id="ownerSms" class="button sms-link" href="sms:+17325810701" aria-disabled="true">
+            Text appointment to shop
+          </a>
+        </aside>
+      </section>
+
+      <section class="details" id="details">
+        <article>
+          <p class="eyebrow">Confirmation Text</p>
+          <h2>What customers receive</h2>
+          <p>
+            Thank you for your business. Your DNS Cutzz appointment
+            is confirmed. Please arrive 5 minutes early and call the shop if you
+            need to change your time.
+          </p>
+        </article>
+        <article>
+          <p class="eyebrow">Shop Phone</p>
+          <h2>+1 (732) 581-0701</h2>
+          <p>
+            This static version prepares appointment details and a text message.
+            Fully automated SMS requires a secure service such as Twilio or
+            another appointment-booking backend.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>DNS Cutzz was created as a CSIT 212 final project concept.</p>
+      <a href="process.html">How AI helped make this site</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
